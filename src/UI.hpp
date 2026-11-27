@@ -160,8 +160,8 @@ protected:
 		CCPoint v[6], v2[6];
 		for (int i = 0; i < 6; i++) {
 			float a = (60.f * i + 30.f) * PI / 180.f;
-			v[i] = {std::cos(a) * size * 0.42f, std::sin(a) * size * 0.42f};
-			v2[i] = {std::cos(a) * size * 0.28f, std::sin(a) * size * 0.28f};
+			v[i] = CCPoint{std::cos(a) * size * 0.42f, std::sin(a) * size * 0.42f};
+            v2[i] = CCPoint{std::cos(a) * size * 0.28f, std::sin(a) * size * 0.28f};
 		}
 		ring->drawPolygon(v, 6, c4f({6, 8, 18}, 0.92f), 1.4f, c4f(ACCENT, 0.9f));
 		ring->drawPolygon(v2, 6, {0, 0, 0, 0}, 0.8f, c4f(ACCENT, 0.35f));
@@ -773,7 +773,7 @@ protected:
 			float x = 318.f + static_cast<float>(j) * (127.f / 119.f);
 			float y = 44.f + std::min(1.f, an.dts[start + j] * 1000.f / ymax) * 82.f;
 			if (j > 0) m_chart->drawSegment(prev, {x, y}, 0.9f, c4f(GREEN, 0.9f));
-			prev = {x, y};
+			prev = CCPoint{x, y};
 		}
 	}
 
