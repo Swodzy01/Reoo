@@ -1,0 +1,29 @@
+{
+	"geode": "4.0.0",
+	"gd": {
+		"win": "2.2081",
+		"android": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081"
+	},
+	"id": "bisr.lumen-macro",
+	"name": "Lumen Macro",
+	"version": "v1.0.0",
+	"developer": "bisr",
+	"description": "Dim-lit macro studio: record, save, select and replay macros per level, with a mouse-following glow and a frame analyzer (1-20 frames).",
+	"tags": ["utility", "interface"],
+	"settings": {
+		"show-hud": {
+			"type": "bool",
+			"name": "Frame HUD",
+			"description": "Show a tiny frame / tick counter in the corner while playing.",
+			"default": true
+		},
+		"pause-glow": {
+			"type": "bool",
+			"name": "Pause Menu Glow",
+			"description": "Soft light that follows your mouse in the pause menu.",
+			"default": true
+		}
+	}
+}
