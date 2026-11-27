@@ -47,7 +47,7 @@ class $modify(LumenBase, GJBaseGameLayer) {
 		GJBaseGameLayer::handleButton(down, button, isPlayer1);
 	}
 
-	void processCommands(float dt) {
+	void processCommands(float dt, bool isHalfTick, bool isLastTick) {
 		auto& s = lumen::S();
 		bool play = isPlayLayer(this);
 
@@ -61,7 +61,7 @@ class $modify(LumenBase, GJBaseGameLayer) {
 			s.injecting = false;
 		}
 
-		GJBaseGameLayer::processCommands(dt);
+		GJBaseGameLayer::processCommands(dt, isHalfTick, isLastTick);
 
 		if (play) s.tick++;
 	}
